@@ -13,5 +13,7 @@ Los actores relevantes de nuestro proyecto serán los siguientes:
 - Personal de salud en turno
 
 Aquí se encuentran los hipervinculos para el resto de nuestros esquemas:
+
  • [Diagrama de contexto](Diagrama-de-contexto)
+
  • [Modelo de dominio](Modelo-de-dominio)
