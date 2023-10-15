@@ -17,3 +17,5 @@ Aquí se encuentran los hipervinculos para el resto de nuestros esquemas:
  • [Diagrama de contexto](Diagrama-de-contexto)
 
  • [Modelo de dominio](Modelo-de-dominio)
+
+ • [Diagramas de secuencia](Diagrama-de-secuencia)
