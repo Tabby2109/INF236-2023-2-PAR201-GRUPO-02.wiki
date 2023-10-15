@@ -18,4 +18,4 @@ Aquí se encuentran los hipervinculos para el resto de nuestros esquemas:
 
  • [Modelo de dominio](Modelo-de-dominio)
 
- • [Diagramas de secuencia](Diagrama-de-secuencia)
+ • [Diagramas de secuencia](Diagramas-de-secuencia)
