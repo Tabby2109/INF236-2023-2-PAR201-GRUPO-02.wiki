@@ -1,1 +1,1 @@
-Este código se basa en la historia de usuario N°1 en relación al personal administrativo haciendo uso del software de imagenología. 
+Este código se basa en la historia de usuario N°1 en relación al personal administrativo haciendo uso del software de imagenología. Dado que aún no se utiliza la conexión/información de la base de datos, se adjunta el código HTML para mostrar el funcionamiento base del software de registro de turnos médicos. 
