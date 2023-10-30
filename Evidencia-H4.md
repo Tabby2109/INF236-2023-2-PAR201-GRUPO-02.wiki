@@ -1,1 +1,3 @@
 Este código se basa en la historia de usuario N°1 en relación al personal administrativo haciendo uso del software de imagenología. Dado que aún no se utiliza la conexión/información de la base de datos, se adjunta el código HTML para mostrar el funcionamiento base del software de registro de turnos médicos. 
+
+https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-02/blob/main/proyecto/pagina.html
