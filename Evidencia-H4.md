@@ -1,0 +1,1 @@
+Este código se basa en la historia de usuario N°1 en relación al personal administrativo haciendo uso del software de imagenología. 
