@@ -11,3 +11,6 @@ Nuestro equipo eligió los Alphas de Team y Software System.
 
 - Team: Lo que se debe hacer es partir definiendo ciertos roles para el desarrollo constante del proyecto, que exista una constante comunicación. Además, definiremos horarios para el desarrollo estable, corrección de errores, entre otros.
 - Way of working: Trabajaremos juntos todo el tiempo, para que exista una mayor participación y motivación. En los espacios de desarrollo, se evaluará un constante mantenimiento.
+
+En la sigguientet tabla se pueden observar los riesgos, estos se encuentran ordenados según la ocurrencia y el impacto sobre el proyecto.
+![image](https://github.com/Tabby2109/INF236-2023-2-PAR201-GRUPO-02/assets/84542201/4846c03b-dc14-4643-9848-329d81805119)
