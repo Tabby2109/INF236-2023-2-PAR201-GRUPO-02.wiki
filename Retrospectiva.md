@@ -1,3 +1,7 @@
+Contexto general:
+El proyecto se trata de crear una página web para imagenología de un hospital, tiene que ser funcional para 3 usuarios de distinto nivel (paciente, medico y admin). El semestre pasado no se logró crear un prototipo funcional, falta frontend y gran conexión a base de datos.
+
+
 Evaluación de los Alphas:
 
 - Stakeholders: 3/6 No hubo mucha participación por parte de los representativos. Si bien el feedback fue recibido y mejorado de manera rápida, no se cumplieron los requisitos mínimos para los stakeholders.
