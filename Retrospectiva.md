@@ -1,6 +1,6 @@
 Contexto general:
 El proyecto se trata de crear una página web para imagenología de un hospital, tiene que ser funcional para 3 usuarios de distinto nivel (paciente, medico y admin). El semestre pasado no se logró crear un prototipo funcional, falta frontend y gran conexión a base de datos.
-
+Ahora realizaremos un análisis general al proyecto, basandonos en las tablas de Alphas.
 
 Evaluación de los Alphas:
 
